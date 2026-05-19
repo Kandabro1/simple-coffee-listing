@@ -1,0 +1,83 @@
+.card {
+    background-color: #1B1D1F;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-image-wrapper {
+    position: relative;
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-badge-popular {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #F6C768;
+    color: #111111;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.card-info {
+    padding: 12px;
+}
+
+.card-name-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.card-name {
+    color: #FEF7EE;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.card-price {
+    background-color: #BEE3CC;
+    color: #111111;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.card-rating-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-rating {
+    color: #FEF7EE;
+    font-size: 14px;
+}
+
+.card-votes {
+    color: #6F757C;
+    font-size: 13px;
+    margin-left: 4px;
+}
+
+.card-no-rating {
+    color: #6F757C;
+    font-size: 14px;
+}
+
+.card-sold-out {
+    color: #ED735D;
+    font-size: 14px;
+    font-weight: 600;
+}

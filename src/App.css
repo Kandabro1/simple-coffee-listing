@@ -1,0 +1,21 @@
+.app {
+  min-height: 100vh;
+  background-image: url('./assets/bg-cafe.jpg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+@media (max-width: 412px) {
+  .app {
+    background-image: url('./assets/bg-cafe-sm.jpg');
+    background-repeat: no-repeat;
+    background-size: contain 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,68 @@
+.coffee-list-container {
+    background-color: #1E1E1E;
+    border-radius: 16px;
+    padding: 48px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.coffee-header {
+    padding-top: 15px;
+    background-image: url('/src/assets/vector.svg');
+    background-repeat: no-repeat;
+    background-position:  415px;
+    background-size: 230px 150px;
+
+}
+
+.coffee-title {
+    color: #FEF7EE;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.coffee-subtitle {
+    color: #6F757C;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 480px;
+    margin: 0 auto 24px auto;
+}
+
+.coffee-filters {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    background: transparent;
+    color: #FEF7EE;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background-color: #4D5562;
+    transition: ease-in-out 0.3s;
+    font-weight: 600;
+}
+
+.coffee-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    text-align: left;
+}
+
+@media (max-width: 412px) {
+    .coffee-grid {
+        grid-template-columns: 1fr;
+    }
+}
